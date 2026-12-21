@@ -1,0 +1,103 @@
+# Axima
+
+**可驗證的上下文壓縮技術棧 + Agent 生態 + WebGPU 混合渲染引擎**
+
+Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文壓縮**」——零模型、零成本、多輪不漂移，
+並圍繞它建構了完整的 Agent 工具鏈與 3D 渲染引擎。
+
+> 主倉庫 / Umbrella repo for all Axima projects.
+> 所有技術模組與 Agent 都在下面，附簡要了解。
+
+---
+
+## 一、核心技術 / Core technology
+
+| 技術 | 簡介 | 倉庫 |
+|---|---|---|
+| **Axima-Flux** | 可驗證上下文壓縮引擎。確定性算法（評分競爭+雙通道+去重+撤銷檢測），零模型、零成本，Compact-Bench 官方數據 81.6% 細節保留 | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) |
+| **Axima-SPEC** | 跨語言規格書，純文檔零代碼，定義系列行為契約 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) |
+
+---
+
+## 二、Agent 技術（12 個）/ Agent technologies
+
+| 技術 | 簡介 | 倉庫 |
+|---|---|---|
+| **Axima-Agent** | 主 Agent。三場景（daily/coding/office）獨立 workflow/rules，工具循環、MCP、壓縮、WebUI | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) |
+| **Axima-KIT** | 通用工具與 MCP 插槽，工具註冊表、SSRF 防護、並發調度 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) |
+| **Axima-WIRE** | 模型 API 統一封裝：格式差異、串流解析、逾時重試、速率限制 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) |
+| **Axima-GUARD** | 隔離、安全與容錯層。路徑沙箱、命令黑名單、權限確認、白名單 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) |
+| **Axima-MEM** | 跨項目長期記憶庫，語義搜索、分層記憶 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) |
+| **Axima-MAP** | 代碼理解層，讓 Agent 看懂代碼結構與依賴 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) |
+| **Axima-EVOLVE** | AI 自動進化與 Skill 自創建，從成功軌跡沉澱可複用技能 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) |
+| **Axima-BENCH** | 可重放軌跡評測，Token/正確率基準，證明 compression 真的有效 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) |
+| **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/Axima-TERM) |
+| **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
+| **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
+| **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/alanchan-io/Axima-DOCS) |
+
+---
+
+## 三、渲染技術 PrismRT（24 個）/ Rendering technologies
+
+主倉庫：[Axima-RT](https://github.com/alanchan-io/Axima-RT) — PrismRT，零依賴 WebGPU 混合光柵+路徑追蹤 3D 渲染庫。
+
+| 技術 | 簡介 |
+|---|---|
+| axirma-rt-bvh | BVH 加速結構 |
+| axirma-rt-pathtracer | 路徑追蹤器 |
+| axirma-rt-hybrid-renderer | 混合光柵+光追 |
+| axirma-rt-blue-noise | 藍噪聲採樣 |
+| axirma-rt-dual-mode-textures | 雙模紋理 |
+| axirma-rt-fft-ocean | FFT 海洋模擬 |
+| axirma-rt-gpu-contract | GPU 資源契約 |
+| axirma-rt-hdri-environment | HDRI 環境光 |
+| axirma-rt-heterogeneous-fog | 異質霧 |
+| axirma-rt-ibl-prefilter | IBL 預濾波 |
+| axirma-rt-light-cdf | 光源 CDF 採樣 |
+| axirma-rt-postfx | 後處理效果 |
+| axirma-rt-procedural-builders | 程序化構建器 |
+| axirma-rt-procedural-geometry | 程序化幾何 |
+| axirma-rt-procedural-materials | 程序化材質 |
+| axirma-rt-scene-tools | 場景工具 |
+| axirma-rt-single-file-bundler | 單文件打包器 |
+| axirma-rt-temporal-reprojection | 時域重投影 |
+| axirma-rt-texture-atlas | 紋理圖集 |
+| axirma-rt-catmull-clark | Catmull-Clark 細分 |
+| axirma-rt-atrous-denoiser | À-Trous 降噪 |
+| axirma-rt-asset-io | 資產 IO |
+| axirma-rt-... | 更多子模組見 [GitHub](https://github.com/alanchan-io?tab=repositories&q=axirma-rt) |
+
+---
+
+## 四、下載與使用 / Get started
+
+```bash
+# 克隆主 Agent
+git clone https://github.com/alanchan-io/Axima-Agent.git
+
+# 或只用壓縮引擎（零依賴）
+git clone https://github.com/alanchan-io/Axima-Flux.git
+
+# 雙擊 GUI（Windows）
+# 下載 release/Axima-GUI.exe 或 installer/Axima-Setup.exe
+```
+
+壓縮引擎接入見 [Axima-Flux README](https://github.com/alanchan-io/Axima-Flux)。
+Agent 使用見 [AGENT_GUIDE.md](https://github.com/alanchan-io/Axima-Agent/blob/master/AGENT_GUIDE.md)。
+
+---
+
+## 五、靈感與對標 / Inspiration
+
+- **Claude Code** — Agent 交互與工具循環的業界標杆
+- **DSH (DeepSeek Harness)** — 開源 Agent 框架，一切皆插件；其 compaction 事務/檢查點設計值得借鑑
+- **Compact-Bench / KEEP-Bench** — 學術基準，驗證上下文壓縮的痛點
+
+Axima 的差異化：**可驗證、零成本、CJK 準確的確定性壓縮**，以及「壓縮即服務」（透過 MCP 讓 Claude/DSH 共用）。
+
+---
+
+## License
+
+各子倉庫各自授權，詳見對應 LICENSE。
