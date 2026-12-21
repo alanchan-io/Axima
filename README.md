@@ -1,5 +1,3 @@
-<div align="center"><img src="assets/axima-logo.png" width="100" alt="Axima"></div>
-
 # Axima
 
 **可驗證的上下文壓縮技術棧 + Agent 生態 + WebGPU 混合渲染引擎**
@@ -16,8 +14,8 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 | 技術 | 簡介 | 倉庫 |
 |---|---|---|
-| **Axima-Flux** | 可驗證上下文壓縮引擎。確定性算法（評分競爭+雙通道+去重+撤銷檢測），零模型、零成本，Compact-Bench 官方數據 81.6% 細節保留 | [Axima-Flux](https://github.com/alanchan-io/axima-agent-flux) |
-| **Axima-SPEC** | 跨語言規格書，純文檔零代碼，定義系列行為契約 | [Axima-SPEC](https://github.com/alanchan-io/axima-agent-spec) |
+| **Axima-Flux** | 可驗證上下文壓縮引擎。確定性算法（評分競爭+雙通道+去重+撤銷檢測），零模型、零成本，Compact-Bench 官方數據默認配置下 40.6% 細節保留（實測 3786/9330） | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) |
+| **Axima-SPEC** | 跨語言規格書，純文檔零代碼，定義系列行為契約 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) |
 
 ---
 
@@ -25,18 +23,18 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 | 技術 | 簡介 | 倉庫 |
 |---|---|---|
-| **Axima-Agent** | 主 Agent。三場景（daily/coding/office）獨立 workflow/rules，工具循環、MCP、壓縮、WebUI | [Axima-Agent](https://github.com/alanchan-io/axima-agent) |
-| **Axima-KIT** | 通用工具與 MCP 插槽，工具註冊表、SSRF 防護、並發調度 | [Axima-KIT](https://github.com/alanchan-io/axima-agent-kit) |
-| **Axima-WIRE** | 模型 API 統一封裝：格式差異、串流解析、逾時重試、速率限制 | [Axima-WIRE](https://github.com/alanchan-io/axima-agent-wire) |
-| **Axima-GUARD** | 隔離、安全與容錯層。路徑沙箱、命令黑名單、權限確認、白名單 | [Axima-GUARD](https://github.com/alanchan-io/axima-agent-guard) |
-| **Axima-MEM** | 跨項目長期記憶庫，語義搜索、分層記憶 | [Axima-MEM](https://github.com/alanchan-io/axima-agent-mem) |
-| **Axima-MAP** | 代碼理解層，讓 Agent 看懂代碼結構與依賴 | [Axima-MAP](https://github.com/alanchan-io/axima-agent-map) |
-| **Axima-EVOLVE** | AI 自動進化與 Skill 自創建，從成功軌跡沉澱可複用技能 | [Axima-EVOLVE](https://github.com/alanchan-io/axima-agent-evolve) |
-| **Axima-BENCH** | 可重放軌跡評測，Token/正確率基準，證明 compression 真的有效 | [Axima-BENCH](https://github.com/alanchan-io/axima-agent-bench) |
-| **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/axima-agent-term) |
-| **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/axima-agent-sim) |
-| **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/axima-agent-lab) |
-| **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/alanchan-io/axima-agent-docs) |
+| **Axima-Agent** | 主 Agent。三場景（daily/coding/office）獨立 workflow/rules，工具循環、MCP、壓縮、WebUI | [Axima-Agent](https://github.com/alanchan-io/Axima-Agent) |
+| **Axima-KIT** | 通用工具與 MCP 插槽，工具註冊表、SSRF 防護、並發調度 | [Axima-KIT](https://github.com/alanchan-io/Axima-KIT) |
+| **Axima-WIRE** | 模型 API 統一封裝：格式差異、串流解析、逾時重試、速率限制 | [Axima-WIRE](https://github.com/alanchan-io/Axima-WIRE) |
+| **Axima-GUARD** | 隔離、安全與容錯層。路徑沙箱、命令黑名單、權限確認、白名單 | [Axima-GUARD](https://github.com/alanchan-io/Axima-GUARD) |
+| **Axima-MEM** | 跨項目長期記憶庫，語義搜索、分層記憶 | [Axima-MEM](https://github.com/alanchan-io/Axima-MEM) |
+| **Axima-MAP** | 代碼理解層，讓 Agent 看懂代碼結構與依賴 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) |
+| **Axima-EVOLVE** | AI 自動進化與 Skill 自創建，從成功軌跡沉澱可複用技能 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) |
+| **Axima-BENCH** | 可重放軌跡評測，Token/正確率基準，證明 compression 真的有效 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) |
+| **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/Axima-TERM) |
+| **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
+| **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
+| **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/alanchan-io/Axima-DOCS) |
 
 ---
 
@@ -76,17 +74,17 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 ```bash
 # 克隆主 Agent
-git clone https://github.com/alanchan-io/axima-agent.git
+git clone https://github.com/alanchan-io/Axima-Agent.git
 
 # 或只用壓縮引擎（零依賴）
-git clone https://github.com/alanchan-io/axima-agent-flux.git
+git clone https://github.com/alanchan-io/Axima-Flux.git
 
 # 雙擊 GUI（Windows）
 # 下載 release/Axima-GUI.exe 或 installer/Axima-Setup.exe
 ```
 
-壓縮引擎接入見 [Axima-Flux README](https://github.com/alanchan-io/axima-agent-flux)。
-Agent 使用見 [AGENT_GUIDE.md](https://github.com/alanchan-io/axima-agent/blob/master/AGENT_GUIDE.md)。
+壓縮引擎接入見 [Axima-Flux README](https://github.com/alanchan-io/Axima-Flux)。
+Agent 使用見 [AGENT_GUIDE.md](https://github.com/alanchan-io/Axima-Agent/blob/master/AGENT_GUIDE.md)。
 
 ---
 
