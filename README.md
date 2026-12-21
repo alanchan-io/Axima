@@ -1,3 +1,5 @@
+<div align="center"><img src="assets/axima-logo.png" width="100" alt="Axima"></div>
+
 # Axima
 
 **可驗證的上下文壓縮技術棧 + Agent 生態 + WebGPU 混合渲染引擎**
