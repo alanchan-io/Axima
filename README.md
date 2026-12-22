@@ -19,7 +19,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 ---
 
-## 二、Agent 技術（12 個）/ Agent technologies
+## 二、Agent 技術（13 個）/ Agent technologies
 
 | 技術 | 簡介 | 倉庫 |
 |---|---|---|
@@ -31,6 +31,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-MAP** | 代碼理解層，讓 Agent 看懂代碼結構與依賴 | [Axima-MAP](https://github.com/alanchan-io/Axima-MAP) |
 | **Axima-EVOLVE** | AI 自動進化與 Skill 自創建，從成功軌跡沉澱可複用技能 | [Axima-EVOLVE](https://github.com/alanchan-io/Axima-EVOLVE) |
 | **Axima-BENCH** | 可重放軌跡評測，Token/正確率基準，證明 compression 真的有效 | [Axima-BENCH](https://github.com/alanchan-io/Axima-BENCH) |
+| **Axima-TRACE** | Agent 執行軌跡記錄：LLM/工具調用、token、耗時、JSONL 導出，供 BENCH/EVOLVE 消費 | [Axima-TRACE](https://github.com/alanchan-io/axima-agent-trace) |
 | **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/Axima-TERM) |
 | **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
 | **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
