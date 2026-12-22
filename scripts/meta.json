@@ -283,11 +283,13 @@
   {
     "name": "axima-cli",
     "description": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
-    "py_modules": [],
+    "py_modules": [
+      "cli"
+    ],
     "test_files": [
       "test_cli.py"
     ],
-    "installable": false
+    "installable": true
   },
   {
     "name": "axima-compiler",
