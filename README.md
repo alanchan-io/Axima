@@ -21,6 +21,8 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-RAG** | 零成本可验证检索：文档切块、BM25 词频检索、可解释贡献，无需 embedding | [Axima-RAG](https://github.com/alanchan-io/axima-rag) |
 | **Axima-COMPRESS** | 统一可验证压缩：统一接口 + 代码库/文档/结构化数据三适配器，保留项可追溯、覆盖率可核对（方向一：压缩扩展到万物） | [Axima-COMPRESS](https://github.com/alanchan-io/axima-compress) |
 | **Axima-STANDARD** | 可验证压缩标准：可验证契约、统一评分规范（A/B/C/D）、兼容性检查与合规证书（方向四：标准化护城河） | [Axima-STANDARD](https://github.com/alanchan-io/axima-standard) |
+| **Axima-BENCHMARK** | 真实可复现压缩基准：独立计算保真率、不接受自报数字，固定真实语料（实测 11→5、保真度 0.641） | [Axima-BENCHMARK](https://github.com/alanchan-io/axima-benchmark) |
+| **Axima-PROOF** | 可验证证据链：sha256 承诺 + 语料/算法指纹 + Merkle 链，让保真率数字可独立复算、防篡改；已接入 CLI/MCP | [Axima-PROOF](https://github.com/alanchan-io/axima-proof) |
 
 ---
 
@@ -47,6 +49,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
 | **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
 | **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/alanchan-io/Axima-DOCS) |
+| **Axima-REDACT** | 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证、已接入 CLI/MCP（roadmap 安全治理 REDACT） | [Axima-REDACT](https://github.com/alanchan-io/axima-agent-redact) |
 
 ---
 
