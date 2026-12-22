@@ -45,6 +45,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-OS** | 操作系统核心模拟：进程调度(FCFS/SJF/优先级/RR)+内存分配；升级为 Agent 任务调度器 + 上下文预算分配，51 任务真实工作流验证 | [Axima-OS](https://github.com/alanchan-io/axima-os) |
 | **Axima-AUTOMATA** | 自动机引擎：DFA/NFA/ε-闭包/子集构造/最小化，反向支撑 compiler lexer | [Axima-AUTOMATA](https://github.com/alanchan-io/axima-automata) |
 | **Axima-SUITE** | 端到端可复现基准：真实加载 7 个压缩模块、三轨明示口径计分、两次确定性校验、hash 承诺 + 篡改检测 | [Axima-SUITE](https://github.com/alanchan-io/axima-suite) |
+| **Axima-VERIFY** | 通用跨实现等价性差分验证：证伪『声称一致』的双实现（实测 Flux Rust 核心 vs Python fallback 严格一致率 0.0、实质分歧 4 项），自包含零兄弟依赖 | [Axima-VERIFY](https://github.com/alanchan-io/axima-verify) |
 | **Axima-WORKFLOW** | 可验证工作流引擎：每步 hash 链凭证 + 失败倒序补偿原子回滚，与 flow/plan/os 分工 | [Axima-WORKFLOW](https://github.com/alanchan-io/axima-workflow) |
 
 ---
