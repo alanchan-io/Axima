@@ -19,7 +19,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 ---
 
-## 二、Agent 技術（16 個）/ Agent technologies
+## 二、Agent 技術（17 個）/ Agent technologies
 
 | 技術 | 簡介 | 倉庫 |
 |---|---|---|
@@ -35,6 +35,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-PLAN** | 任務分解與規劃：DAG 步驟、拓撲排序、環檢測、就緒步驟、失敗重試、JSON 持久化 | [Axima-PLAN](https://github.com/alanchan-io/axima-agent-plan) |
 | **Axima-PROMPT** | 提示詞管理：版本化、安全變量插值、確定性 A/B 分流、JSON 持久化 | [Axima-PROMPT](https://github.com/alanchan-io/axima-agent-prompt) |
 | **Axima-FLOW** | 工作流編排：順序執行、失敗停止、檢查點、斷點續跑；與 PLAN 分工（規劃→執行） | [Axima-FLOW](https://github.com/alanchan-io/axima-agent-flow) |
+| **Axima-EVAL** | 在線評估與質量門禁：規則化輸出檢查（長度/關鍵詞/JSON/非空），結構化結果 | [Axima-EVAL](https://github.com/alanchan-io/axima-agent-eval) |
 | **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/Axima-TERM) |
 | **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
 | **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
