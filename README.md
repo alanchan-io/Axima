@@ -32,6 +32,8 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-CORPUS** | 标准化评测语料集：固定真实语料 + 跨模块对比协议，数字可比可复现 | [Axima-CORPUS](https://github.com/alanchan-io/axima-corpus) |
 | **Axima-HIERARCHICAL** | 分层压缩：骨架→要点→细节，budget 控制展开，单调包含 | [Axima-HIERARCHICAL](https://github.com/alanchan-io/axima-hierarchical) |
 | **Axima-HARNESS** | 评测 harness 补强：CJK 感知 token 计数 + 可验证评测结果（补 eval_harness 缺口） | [Axima-HARNESS](https://github.com/alanchan-io/axima-agent-harness) |
+| **Axima-DS** | 确定性数据结构库：Merkle Tree/Bloom Filter/一致性哈希/HyperLogLog，纯标准库自研 | [Axima-DS](https://github.com/alanchan-io/axima-ds) |
+| **Axima-DIFF** | 增量差分协议：Myers 最少编辑脚本 + 可验证 patch，代码/文档版本对比 | [Axima-DIFF](https://github.com/alanchan-io/axima-diff) |
 
 ---
 
