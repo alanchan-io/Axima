@@ -40,6 +40,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-OPT** | 优化算法库：梯度下降/模拟退火/遗传算法/贪心+DP，全部对照解析解验证 | [Axima-OPT](https://github.com/alanchan-io/axima-opt) |
 | **Axima-COMPILER** | 表达式编译器：词法→AST→字节码→VM，三重可验证（AST/VM/Python eval 一致） | [Axima-COMPILER](https://github.com/alanchan-io/axima-compiler) |
 | **Axima-DB** | 最小数据库引擎：B+树索引+表存储+查询+事务+持久化，对照 oracle 验证 | [Axima-DB](https://github.com/alanchan-io/axima-db) |
+| **Axima-OS** | 操作系统核心模拟：进程调度(FCFS/SJF/优先级/RR)+内存分配，不变量验证 | [Axima-OS](https://github.com/alanchan-io/axima-os) |
 
 ---
 
