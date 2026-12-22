@@ -1,0 +1,71 @@
+name: Publish axima meta-package to PyPI
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build meta wheel from dist_pypi wheels
+        run: |
+          python - << 'PY'
+          import zipfile, glob, os, hashlib, base64, csv, io
+          files = {}
+          for whl in sorted(glob.glob('dist_pypi/*.whl')):
+              z = zipfile.ZipFile(whl)
+              for n in z.namelist():
+                  if '.dist-info/' in n:
+                      continue
+                  files[n] = z.read(n)
+          print(len(files), 'files merged')
+          meta = """Metadata-Version: 2.1
+          Name: axima
+          Version: 0.1.0
+          Summary: Axima meta-package: all 39 Python modules in one install
+          Author: Alan Chan
+          License: MIT
+          Project-URL: Homepage, https://github.com/alanchan-io/Axima
+          Requires-Python: >=3.9
+          Description-Content-Type: text/markdown
+
+          # axima
+
+          All 39 Axima Python modules in a single install:
+
+              pip install axima
+
+          Modules are imported as `axima.<module>`, for example
+          `import axima.compress`, `import axima.cli`, `import axima.mcp`.
+
+          Source: https://github.com/alanchan-io/Axima
+          """
+          wheel = "Wheel-Version: 1.0\nGenerator: axima-meta-build\nRoot-Is-Purelib: true\nTag: py3-none-any\n"
+          os.makedirs('dist', exist_ok=True)
+          out = 'dist/axima-0.1.0-py3-none-any.whl'
+          records = []
+          with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
+              for n, data in sorted(files.items()):
+                  z.writestr(n, data)
+                  h = base64.urlsafe_b64encode(hashlib.sha256(data).digest()).rstrip(b'=').decode()
+                  records.append((n, f'sha256={h}', len(data)))
+              for n, data in [('axima-0.1.0.dist-info/METADATA', meta.encode()),
+                              ('axima-0.1.0.dist-info/WHEEL', wheel.encode())]:
+                  z.writestr(n, data)
+                  h = base64.urlsafe_b64encode(hashlib.sha256(data).digest()).rstrip(b'=').decode()
+                  records.append((n, f'sha256={h}', len(data)))
+              rec = io.StringIO(); w = csv.writer(rec, lineterminator='\n')
+              for r in records:
+                  w.writerow(r)
+              w.writerow(('axima-0.1.0.dist-info/RECORD', '', ''))
+              z.writestr('axima-0.1.0.dist-info/RECORD', rec.getvalue())
+          print(out, os.path.getsize(out))
+          PY
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
