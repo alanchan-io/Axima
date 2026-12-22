@@ -1,3 +1,6 @@
+> 🧭 **三条独立技术线**：可验证压缩核心 / Agent 生态() / PrismRT WebGPU 渲染(，已归档)。三线共用品牌但互不依赖、可单独使用；关系说明见 [Axima-DOCS/docs/relations.md](https://github.com/alanchan-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩阵见 [compatibility.md](https://github.com/alanchan-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 见 https://alanchan-io.github.io/Axima-RT/ 。
+> ▶️ **端到端可跑示范**：[E2E_REPORT.md](E2E_REPORT.md) — 真实 coding session → 压缩 → 对照截断/摘要 baseline，实测省 51.46% token、Flux 保真 0.6401 高于截断 0.6293。
+
 > 📦 **pip 可装 / Installable**：全部 48 个 Python 模块均带 PEP 621 `pyproject.toml`（运行时零依赖），`pip install git+https://github.com/alanchan-io/axima-compress.git` 即可安装，无需手动 clone import。
 > ✅ **CI**：全部 Python 模块与 RT 模块均带 GitHub Actions CI，自动跑 `test_*.py`；统一生成器见 [scripts/packaging.py](scripts/packaging.py)。
 
