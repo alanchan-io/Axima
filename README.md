@@ -1,4 +1,4 @@
-> 📊 **全系列真实测试报告**：[TEST_REPORT.md](TEST_REPORT.md) — 41 模块 / 67 测试文件 / 501 PASS，每个模块的执行结果、改变、优点、缺点 + 真实数字。
+> 📊 **全系列真实测试报告**：[TEST_REPORT.md](TEST_REPORT.md) — 41 模块 / 67 测试文件 / 501 PASS（本轮本地实测部分；全系列 GitHub 共 73 个 axima* 仓库，清单见 [AXIMA_INVENTORY.md](https://github.com/alanchan-io/Axima)），每个模块的执行结果、改变、优点、缺点 + 真实数字。
 
 # Axima
 
@@ -42,7 +42,10 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-OPT** | 优化算法库：梯度下降/模拟退火/遗传算法/贪心+DP，全部对照解析解验证 | [Axima-OPT](https://github.com/alanchan-io/axima-opt) |
 | **Axima-COMPILER** | 表达式编译器：词法→AST→字节码→VM，三重可验证（AST/VM/Python eval 一致） | [Axima-COMPILER](https://github.com/alanchan-io/axima-compiler) |
 | **Axima-DB** | 最小数据库引擎：B+树索引+表存储+查询+事务+持久化，对照 oracle 验证 | [Axima-DB](https://github.com/alanchan-io/axima-db) |
-| **Axima-OS** | 操作系统核心模拟：进程调度(FCFS/SJF/优先级/RR)+内存分配，不变量验证 | [Axima-OS](https://github.com/alanchan-io/axima-os) |
+| **Axima-OS** | 操作系统核心模拟：进程调度(FCFS/SJF/优先级/RR)+内存分配；升级为 Agent 任务调度器 + 上下文预算分配，51 任务真实工作流验证 | [Axima-OS](https://github.com/alanchan-io/axima-os) |
+| **Axima-AUTOMATA** | 自动机引擎：DFA/NFA/ε-闭包/子集构造/最小化，反向支撑 compiler lexer | [Axima-AUTOMATA](https://github.com/alanchan-io/axima-automata) |
+| **Axima-SUITE** | 端到端可复现基准：真实加载 7 个压缩模块、三轨明示口径计分、两次确定性校验、hash 承诺 + 篡改检测 | [Axima-SUITE](https://github.com/alanchan-io/axima-suite) |
+| **Axima-WORKFLOW** | 可验证工作流引擎：每步 hash 链凭证 + 失败倒序补偿原子回滚，与 flow/plan/os 分工 | [Axima-WORKFLOW](https://github.com/alanchan-io/axima-workflow) |
 
 ---
 
