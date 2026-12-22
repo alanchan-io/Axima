@@ -1,0 +1,581 @@
+[
+  {
+    "name": "axima-agent",
+    "description": "Axima 主 Agent — 三场景(daily/coding/office)独立智能体、工具循环、MCP、可验证压缩、WebUI",
+    "py_modules": [
+      "axima_cli",
+      "compress_mcp_server"
+    ],
+    "test_files": [
+      "test_all.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-bench",
+    "description": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+    "py_modules": [
+      "eval_harness",
+      "tdd_loop",
+      "trace"
+    ],
+    "test_files": [
+      "test_bench.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-cache",
+    "description": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
+    "py_modules": [
+      "cache"
+    ],
+    "test_files": [
+      "test_cache.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-cost",
+    "description": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
+    "py_modules": [
+      "cost"
+    ],
+    "test_files": [
+      "test_cost.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-eval",
+    "description": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
+    "py_modules": [
+      "eval"
+    ],
+    "test_files": [
+      "test_eval.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-evolve",
+    "description": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+    "py_modules": [
+      "engine",
+      "skill"
+    ],
+    "test_files": [
+      "test_evolve.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-flow",
+    "description": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
+    "py_modules": [
+      "flow"
+    ],
+    "test_files": [
+      "test_flow.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-flux",
+    "description": "Verifiable zero-model context compression for AI agents. 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible).",
+    "py_modules": [
+      "axima_cli",
+      "axima_entry",
+      "axima_gui_entry",
+      "compare_llm",
+      "compress_mcp_server",
+      "demo_real_agent",
+      "run_official_bench"
+    ],
+    "test_files": [],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-guard",
+    "description": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+    "py_modules": [
+      "fuzzy_patch",
+      "permissions",
+      "shadow_git"
+    ],
+    "test_files": [
+      "test_guard.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-harness",
+    "description": "Axima axima-agent-harness module",
+    "py_modules": [
+      "harness"
+    ],
+    "test_files": [
+      "test_harness.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-kit",
+    "description": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+    "py_modules": [
+      "mcp_adapter",
+      "registry",
+      "tools",
+      "web"
+    ],
+    "test_files": [
+      "test_kit.py",
+      "test_web.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-map",
+    "description": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+    "py_modules": [
+      "ast_index",
+      "hybrid_search",
+      "lsp_bridge",
+      "repo_map"
+    ],
+    "test_files": [
+      "test_map.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-mem",
+    "description": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+    "py_modules": [
+      "exporter",
+      "memory",
+      "retriever"
+    ],
+    "test_files": [
+      "test_mem.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-plan",
+    "description": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
+    "py_modules": [
+      "plan"
+    ],
+    "test_files": [
+      "test_plan.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-prompt",
+    "description": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
+    "py_modules": [
+      "prompt"
+    ],
+    "test_files": [
+      "test_prompt.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-redact",
+    "description": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
+    "py_modules": [
+      "redact"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_redact.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-trace",
+    "description": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
+    "py_modules": [
+      "trace"
+    ],
+    "test_files": [
+      "test_trace.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-agent-wire",
+    "description": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+    "py_modules": [
+      "provider",
+      "retry",
+      "scheduler",
+      "stream"
+    ],
+    "test_files": [
+      "test_wire.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-audit",
+    "description": "Axima axima-audit module",
+    "py_modules": [
+      "audit"
+    ],
+    "test_files": [
+      "test_audit.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-automata",
+    "description": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+    "py_modules": [
+      "automata"
+    ],
+    "test_files": [
+      "test_automata.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-benchmark",
+    "description": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+    "py_modules": [
+      "benchmark"
+    ],
+    "test_files": [
+      "test_benchmark.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-bpe",
+    "description": "Axima axima-bpe module",
+    "py_modules": [
+      "bpe"
+    ],
+    "test_files": [
+      "test_bpe.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-cjk",
+    "description": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+    "py_modules": [
+      "cjk"
+    ],
+    "test_files": [
+      "test_cjk.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-cli",
+    "description": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+    "py_modules": [],
+    "test_files": [
+      "test_cli.py"
+    ],
+    "installable": false
+  },
+  {
+    "name": "axima-compiler",
+    "description": "Axima axima-compiler module",
+    "py_modules": [
+      "compiler"
+    ],
+    "test_files": [
+      "test_compiler.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-compress",
+    "description": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
+    "py_modules": [
+      "compress"
+    ],
+    "test_files": [
+      "test_compress.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-compress-code",
+    "description": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
+    "py_modules": [
+      "code"
+    ],
+    "test_files": [
+      "test_code.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-compress-data",
+    "description": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
+    "py_modules": [
+      "data"
+    ],
+    "test_files": [
+      "test_data.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-compress-doc",
+    "description": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
+    "py_modules": [
+      "doc"
+    ],
+    "test_files": [
+      "test_doc.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-compress-quality",
+    "description": "Axima axima-compress-quality module",
+    "py_modules": [
+      "quality"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_quality.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-corpus",
+    "description": "Axima axima-corpus module",
+    "py_modules": [
+      "corpus"
+    ],
+    "test_files": [
+      "test_corpus.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-db",
+    "description": "Axima axima-db module",
+    "py_modules": [
+      "db"
+    ],
+    "test_files": [
+      "test_db.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-diff",
+    "description": "Axima axima-diff module",
+    "py_modules": [
+      "diff"
+    ],
+    "test_files": [
+      "test_diff.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-ds",
+    "description": "Axima axima-ds module",
+    "py_modules": [
+      "ds"
+    ],
+    "test_files": [
+      "test_ds.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-hierarchical",
+    "description": "Axima axima-hierarchical module",
+    "py_modules": [
+      "hierarchical"
+    ],
+    "test_files": [
+      "test_hierarchical.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-info",
+    "description": "Axima axima-info module",
+    "py_modules": [
+      "info"
+    ],
+    "test_files": [
+      "test_info.py",
+      "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-kb",
+    "description": "Axima axima-kb module",
+    "py_modules": [
+      "kb"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_kb.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-linalg",
+    "description": "Axima axima-linalg module",
+    "py_modules": [
+      "linalg"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_linalg.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-mcp",
+    "description": "Axima MCP server: compression as a service over Model Context Protocol",
+    "py_modules": [
+      "mcp"
+    ],
+    "test_files": [
+      "test_mcp.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-opt",
+    "description": "Axima axima-opt module",
+    "py_modules": [
+      "opt"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_opt.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-os",
+    "description": "OS core and Agent task scheduler with real workflow data",
+    "py_modules": [
+      "os_core",
+      "scheduler"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_os.py",
+      "test_real_workflow.py",
+      "test_scheduler.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-proof",
+    "description": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
+    "py_modules": [
+      "proof"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_proof.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-rag",
+    "description": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
+    "py_modules": [
+      "rag"
+    ],
+    "test_files": [
+      "test_rag.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-reversible",
+    "description": "Axima axima-reversible module",
+    "py_modules": [
+      "reversible"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_reversible.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-standard",
+    "description": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
+    "py_modules": [
+      "standard"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_standard.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-stream",
+    "description": "Axima 流式可验证压缩",
+    "py_modules": [
+      "stream"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_stream.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-suite",
+    "description": "End-to-end reproducible benchmark for all Axima compression modules",
+    "py_modules": [
+      "suite"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_suite.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-workflow",
+    "description": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
+    "py_modules": [
+      "workflow"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_workflow.py"
+    ],
+    "installable": true
+  }
+]
