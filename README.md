@@ -1,3 +1,6 @@
+> 📦 **pip 可装 / Installable**：全部 48 个 Python 模块均带 PEP 621 `pyproject.toml`（运行时零依赖），`pip install git+https://github.com/alanchan-io/axima-compress.git` 即可安装，无需手动 clone import。
+> ✅ **CI**：全部 Python 模块与 RT 模块均带 GitHub Actions CI，自动跑 `test_*.py`；统一生成器见 [scripts/packaging.py](scripts/packaging.py)。
+
 > 📊 **全系列真实测试报告**：[TEST_REPORT.md](TEST_REPORT.md) — 41 模块 / 67 测试文件 / 501 PASS（本轮本地实测部分；全系列 GitHub 共 73 个 axima* 仓库，清单见 [AXIMA_INVENTORY.md](https://github.com/alanchan-io/Axima)），每个模块的执行结果、改变、优点、缺点 + 真实数字。
 
 # Axima
