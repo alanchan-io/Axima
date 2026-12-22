@@ -38,6 +38,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-BPE** | BPE 子词切分：从语料学合并规则，encode/decode 无损，精确 token 计数 | [Axima-BPE](https://github.com/alanchan-io/axima-bpe) |
 | **Axima-LINALG** | 轻量线性代数：向量/矩阵/余弦相似度/TF-IDF，支撑检索与相似度 | [Axima-LINALG](https://github.com/alanchan-io/axima-linalg) |
 | **Axima-OPT** | 优化算法库：梯度下降/模拟退火/遗传算法/贪心+DP，全部对照解析解验证 | [Axima-OPT](https://github.com/alanchan-io/axima-opt) |
+| **Axima-COMPILER** | 表达式编译器：词法→AST→字节码→VM，三重可验证（AST/VM/Python eval 一致） | [Axima-COMPILER](https://github.com/alanchan-io/axima-compiler) |
 
 ---
 
