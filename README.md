@@ -23,6 +23,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-STANDARD** | 可验证压缩标准：可验证契约、统一评分规范（A/B/C/D）、兼容性检查与合规证书（方向四：标准化护城河） | [Axima-STANDARD](https://github.com/alanchan-io/axima-standard) |
 | **Axima-BENCHMARK** | 真实可复现压缩基准：独立计算保真率、不接受自报数字，固定真实语料（实测 11→5、保真度 0.641） | [Axima-BENCHMARK](https://github.com/alanchan-io/axima-benchmark) |
 | **Axima-PROOF** | 可验证证据链：sha256 承诺 + 语料/算法指纹 + Merkle 链，让保真率数字可独立复算、防篡改；已接入 CLI/MCP | [Axima-PROOF](https://github.com/alanchan-io/axima-proof) |
+| **Axima-COMPRESS-CODE/DOC/DATA** | 方向一三适配器：符号感知代码压缩（保留签名/依赖）、结构感知文档压缩（大纲）、类型保真数据压缩（list 不变 dict 键），均已接入 CLI/MCP | [CODE](https://github.com/alanchan-io/axima-compress-code) · [DOC](https://github.com/alanchan-io/axima-compress-doc) · [DATA](https://github.com/alanchan-io/axima-compress-data) |
 
 ---
 
