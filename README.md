@@ -16,6 +16,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 |---|---|---|
 | **Axima-Flux** | 可驗證上下文壓縮引擎。確定性算法（評分競爭+雙通道+去重+撤銷檢測），零模型、零成本，Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330） | [Axima-Flux](https://github.com/alanchan-io/Axima-Flux) |
 | **Axima-SPEC** | 跨語言規格書，純文檔零代碼，定義系列行為契約 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) |
+| **Axima-CJK** | CJK 分词与压缩优化：词典分词、字符 n-gram、词频、CJK 占比与切分，供 Flux 压缩调用 | [Axima-CJK](https://github.com/alanchan-io/axima-cjk) |
 
 ---
 
