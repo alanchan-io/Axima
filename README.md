@@ -28,6 +28,10 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-QUALITY** | 压缩保真度提升：语义去重 + 贪心最大覆盖，真实语料保真度 0.394→0.544（budget=2）等，数字不虚报 | [Axima-QUALITY](https://github.com/alanchan-io/axima-compress-quality) |
 | **Axima-KB** | 零成本知识层：实体识别 + 关系抽取 + 三元组图谱 + 图查询，与 RAG 互补（roadmap KB/GRAPH/QUERY） | [Axima-KB](https://github.com/alanchan-io/axima-kb) |
 | **Axima-AUDIT** | 可验证审计链：append-only Agent 行为日志 + hash 链，篡改/删除断链（roadmap AUDIT） | [Axima-AUDIT](https://github.com/alanchan-io/axima-audit) |
+| **Axima-REVERSIBLE** | 可逆无损压缩：字典+差分+varint，decode(encode)==原文 100% 还原 | [Axima-REVERSIBLE](https://github.com/alanchan-io/axima-reversible) |
+| **Axima-CORPUS** | 标准化评测语料集：固定真实语料 + 跨模块对比协议，数字可比可复现 | [Axima-CORPUS](https://github.com/alanchan-io/axima-corpus) |
+| **Axima-HIERARCHICAL** | 分层压缩：骨架→要点→细节，budget 控制展开，单调包含 | [Axima-HIERARCHICAL](https://github.com/alanchan-io/axima-hierarchical) |
+| **Axima-HARNESS** | 评测 harness 补强：CJK 感知 token 计数 + 可验证评测结果（补 eval_harness 缺口） | [Axima-HARNESS](https://github.com/alanchan-io/axima-agent-harness) |
 
 ---
 
