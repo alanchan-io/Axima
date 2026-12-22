@@ -18,6 +18,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-SPEC** | 跨語言規格書，純文檔零代碼，定義系列行為契約 | [Axima-SPEC](https://github.com/alanchan-io/Axima-SPEC) |
 | **Axima-CJK** | CJK 分词与压缩优化：词典分词、字符 n-gram、词频、CJK 占比与切分，供 Flux 压缩调用 | [Axima-CJK](https://github.com/alanchan-io/axima-cjk) |
 | **Axima-CLI** | 统一命令行入口：命令注册表、分发、内置 help/list/version、可信目录插件发现 | [Axima-CLI](https://github.com/alanchan-io/axima-cli) |
+| **Axima-RAG** | 零成本可验证检索：文档切块、BM25 词频检索、可解释贡献，无需 embedding | [Axima-RAG](https://github.com/alanchan-io/axima-rag) |
 
 ---
 
