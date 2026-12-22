@@ -25,6 +25,9 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-PROOF** | 可验证证据链：sha256 承诺 + 语料/算法指纹 + Merkle 链，让保真率数字可独立复算、防篡改；已接入 CLI/MCP | [Axima-PROOF](https://github.com/alanchan-io/axima-proof) |
 | **Axima-COMPRESS-CODE/DOC/DATA** | 方向一三适配器：符号感知代码压缩（保留签名/依赖）、结构感知文档压缩（大纲）、类型保真数据压缩（list 不变 dict 键），均已接入 CLI/MCP | [CODE](https://github.com/alanchan-io/axima-compress-code) · [DOC](https://github.com/alanchan-io/axima-compress-doc) · [DATA](https://github.com/alanchan-io/axima-compress-data) |
 | **Axima-STREAM** | 流式可验证压缩：增量处理 + 每次 feed 输出 hash 凭证串成链，篡改历史/状态断链（新方向，已接入 CLI/MCP） | [Axima-STREAM](https://github.com/alanchan-io/axima-stream) |
+| **Axima-QUALITY** | 压缩保真度提升：语义去重 + 贪心最大覆盖，真实语料保真度 0.394→0.544（budget=2）等，数字不虚报 | [Axima-QUALITY](https://github.com/alanchan-io/axima-compress-quality) |
+| **Axima-KB** | 零成本知识层：实体识别 + 关系抽取 + 三元组图谱 + 图查询，与 RAG 互补（roadmap KB/GRAPH/QUERY） | [Axima-KB](https://github.com/alanchan-io/axima-kb) |
+| **Axima-AUDIT** | 可验证审计链：append-only Agent 行为日志 + hash 链，篡改/删除断链（roadmap AUDIT） | [Axima-AUDIT](https://github.com/alanchan-io/axima-audit) |
 
 ---
 
