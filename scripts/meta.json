@@ -376,6 +376,42 @@
     "installable": true
   },
   {
+    "name": "axima-crdt",
+    "description": "本地优先可验证同步 CRDT（GCounter/PNCounter/LWW/ORSet/RGA）",
+    "py_modules": [
+      "crdt"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_crdt.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-cron",
+    "description": "Cron 时间调度与可验证时间戳",
+    "py_modules": [
+      "cron"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_cron.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-crypto",
+    "description": "系统密码学原语（承诺/Merkle证明/Shamir秘密共享/HMAC）",
+    "py_modules": [
+      "crypto"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_crypto.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-db",
     "description": "Axima axima-db module",
     "py_modules": [
@@ -408,6 +444,18 @@
     "test_files": [
       "test_ds.py",
       "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-fs",
+    "description": "虚拟文件系统与可验证归档（内容寻址 inode/Merkle 根）",
+    "py_modules": [
+      "fs"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_fs.py"
     ],
     "installable": true
   },
@@ -467,6 +515,18 @@
     ],
     "test_files": [
       "test_mcp.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-net",
+    "description": "确定性网络协议（长度前缀帧/CRC32/滑动窗口）",
+    "py_modules": [
+      "net"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_net.py"
     ],
     "installable": true
   },
@@ -533,6 +593,18 @@
     "installable": true
   },
   {
+    "name": "axima-search",
+    "description": "经典搜索与索引（倒排索引/Trie/编辑距离/布尔查询）",
+    "py_modules": [
+      "search"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_search.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-standard",
     "description": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
     "py_modules": [
@@ -565,6 +637,30 @@
     "test_files": [
       "test_integration.py",
       "test_suite.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-viz",
+    "description": "确定性 2D SVG 可视化（柱状/折线/饼/树图）",
+    "py_modules": [
+      "viz"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_viz.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-vm",
+    "description": "字节码虚拟机（栈式指令集/汇编器/gas/轨迹哈希）",
+    "py_modules": [
+      "vm"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_vm.py"
     ],
     "installable": true
   },

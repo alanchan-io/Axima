@@ -1,10 +1,10 @@
 > 🧭 **三條獨立技術線**：可驗證壓縮核心 / Agent 生態(`axima-agent-*`) / PrismRT WebGPU 渲染(`axima-rt-*`，已歸檔)。三線共用品牌但互不依賴、可單獨使用；關係說明見 [Axima-DOCS/docs/relations.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩陣見 [compatibility.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 見 https://axima-io.github.io/Axima-RT/ 。
 > ▶️ **端到端可跑示範**：[E2E_REPORT.md](E2E_REPORT.md) — 真實 coding session → 壓縮 → 對照截斷/摘要 baseline，實測省 51.46% token、Flux 保真 0.6401 高於截斷 0.6293。
 
-> 📦 **pip 可裝 / Installable（namespace package）**：全部 48 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
+> 📦 **pip 可裝 / Installable（namespace package）**：全部 56 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
 > ✅ **CI**：全部 Python 模塊與 RT 模塊均帶 GitHub Actions CI，自動跑 `test_*.py`；統一生成器見 [scripts/packaging.py](scripts/packaging.py)。
 
-> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 41 模塊 / 67 測試文件 / 501 PASS（本輪本地實測部分；全系列 GitHub 共 74 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
+> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 41+8 模塊 / 67+16 測試文件 / 501+85 PASS（全量本地實測 89 文件 / 630 PASS；全系列 GitHub 共 84 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
 
 # Axima
 
