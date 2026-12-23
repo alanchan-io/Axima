@@ -28,6 +28,9 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-CLI** | 統一命令行入口：命令註冊表、分發、內置 help/list/version、可信目錄插件發現 | [Axima-CLI](https://github.com/axima-io/axima-cli) |
 | **Axima-RAG** | 零成本可驗證檢索：文檔切塊、BM25 詞頻檢索、可解釋貢獻，無需 embedding | [Axima-RAG](https://github.com/axima-io/axima-rag) |
 | **Axima-COMPRESS** | 統一可驗證壓縮：統一接口 + 代碼庫/文檔/結構化數據三適配器，保留項可追溯、覆蓋率可覈對（方向一：壓縮擴展到萬物） | [Axima-COMPRESS](https://github.com/axima-io/axima-compress) |
+| **Axima-CRDT** | 本地優先可驗證同步：GCounter/PNCounter/LWW/ORSet/RGA，merge 滿足交換/結合/冪等，指紋驗證收斂 | [Axima-CRDT](https://github.com/axima-io/axima-crdt) |
+| **Axima-CRYPTO** | 系統密碼學原語：哈希承諾、Merkle 包含證明、Shamir 秘密共享、HMAC 認證 | [Axima-CRYPTO](https://github.com/axima-io/axima-crypto) |
+| **Axima-VIZ** | 確定性 2D SVG 可視化：柱狀/折線/餅/樹圖，字節級可復現 + SHA-256 指紋 | [Axima-VIZ](https://github.com/axima-io/axima-viz) |
 | **Axima-STANDARD** | 可驗證壓縮標準：可驗證契約、統一評分規範（A/B/C/D）、兼容性檢查與合規證書（方向四：標準化護城河） | [Axima-STANDARD](https://github.com/axima-io/axima-standard) |
 | **Axima-BENCHMARK** | 真實可復現壓縮基準：獨立計算保真率、不接受自報數字，固定真實語料（實測 11→5、保真度 0.641） | [Axima-BENCHMARK](https://github.com/axima-io/axima-benchmark) |
 | **Axima-PROOF** | 可驗證證據鏈：sha256 承諾 + 語料/算法指紋 + Merkle 鏈，讓保真率數字可獨立復算、防篡改；已接入 CLI/MCP | [Axima-PROOF](https://github.com/axima-io/axima-proof) |
