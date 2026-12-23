@@ -1,4 +1,4 @@
-> 🧭 **三條獨立技術線**：可驗證壓縮核心 / Agent 生態(`axima-agent-*`) / PrismRT WebGPU 渲染(`axima-rt-*`，已歸檔)。三線共用品牌但互不依賴、可單獨使用；關係說明見 [Axima-DOCS/docs/relations.md](https://github.com/alanchan-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩陣見 [compatibility.md](https://github.com/alanchan-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 見 https://alanchan-io.github.io/Axima-RT/ 。
+> 🧭 **三條獨立技術線**：可驗證壓縮核心 / Agent 生態(`axima-agent-*`) / PrismRT WebGPU 渲染(`axima-rt-*`，已歸檔)。三線共用品牌但互不依賴、可單獨使用；關係說明見 [Axima-DOCS/docs/relations.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩陣見 [compatibility.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 見 https://alanchan-io.github.io/Axima-RT/ 。
 > ▶️ **端到端可跑示範**：[E2E_REPORT.md](E2E_REPORT.md) — 真實 coding session → 壓縮 → 對照截斷/摘要 baseline，實測省 51.46% token、Flux 保真 0.6401 高於截斷 0.6293。
 
 > 📦 **pip 可裝 / Installable（namespace package）**：全部 48 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/alanchan-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
@@ -78,7 +78,7 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-TERM** | CLI 視覺與手感共用庫：Diff 對照、串流打印、進度顯示 | [Axima-TERM](https://github.com/alanchan-io/Axima-TERM) |
 | **Axima-SIM** | 物理與數值模擬沙盒 | [Axima-SIM](https://github.com/alanchan-io/Axima-SIM) |
 | **Axima-LAB** | 實驗孵化場，新技術原型 | [Axima-LAB](https://github.com/alanchan-io/Axima-LAB) |
-| **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/alanchan-io/Axima-DOCS) |
+| **Axima-DOCS** | 系列總文件與技術誌 | [Axima-DOCS](https://github.com/axima-io/Axima-DOCS) |
 | **Axima-REDACT** | 確定性脫敏：送 LLM 前脫敏密鑰/token/PII，可驗證、已接入 CLI/MCP（roadmap 安全治理 REDACT） | [Axima-REDACT](https://github.com/alanchan-io/axima-agent-redact) |
 
 ---
