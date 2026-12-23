@@ -27,11 +27,11 @@ jobs:
           print(len(files), 'files merged')
           meta = """Metadata-Version: 2.1
           Name: axima
-          Version: 0.1.0
+          Version: 0.1.1
           Summary: Axima meta-package: all 39 Python modules in one install
           Author: Alan Chan
           License: MIT
-          Project-URL: Homepage, https://github.com/alanchan-io/Axima
+          Project-URL: Homepage, https://github.com/axima-io/Axima
           Requires-Python: >=3.9
           Description-Content-Type: text/markdown
 
