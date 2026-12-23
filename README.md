@@ -118,6 +118,21 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 
 ---
 
+## 純計算機基礎 / CS fundamentals（跳出 AI，零模型、可驗證）
+
+| 技術 | 簡介 | 倉庫 |
+|---|---|---|
+| **Axima-NET** | 確定性網絡協議：長度前綴幀 + CRC32、滑動窗口、可驗證完整性 | [Axima-NET](https://github.com/axima-io/axima-net) |
+| **Axima-VM** | 字節碼虛擬機：棧式指令集、匯編器、gas 限制、執行軌跡哈希 | [Axima-VM](https://github.com/axima-io/axima-vm) |
+| **Axima-FS** | 虛擬文件系統與可驗證歸檔：內容尋址 inode、Merkle 根、pack/unpack | [Axima-FS](https://github.com/axima-io/axima-fs) |
+| **Axima-CRON** | Cron 時間調度與可驗證時間戳（避免與標準庫 time 衝突） | [Axima-CRON](https://github.com/axima-io/axima-cron) |
+| **Axima-SEARCH** | 經典搜索與索引：倒排索引、Trie、編輯距離、AND/OR/NOT 布爾查詢 | [Axima-SEARCH](https://github.com/axima-io/axima-search) |
+| **Axima-CRDT** | 本地優先可驗證同步：GCounter/PNCounter/LWW/ORSet/RGA，收斂指紋 | [Axima-CRDT](https://github.com/axima-io/axima-crdt) |
+| **Axima-CRYPTO** | 系統密碼學原語：哈希承諾、Merkle 證明、Shamir 秘密共享、HMAC | [Axima-CRYPTO](https://github.com/axima-io/axima-crypto) |
+| **Axima-VIZ** | 確定性 2D SVG 可視化：柱狀/折線/餅/樹圖，字節級可復現 | [Axima-VIZ](https://github.com/axima-io/axima-viz) |
+
+---
+
 ## 四、下載與使用 / Get started
 
 ```bash
