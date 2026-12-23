@@ -27,7 +27,7 @@ jobs:
           print(len(files), 'files merged')
           meta = """Metadata-Version: 2.1
           Name: axima
-          Version: 0.1.2
+          Version: 0.1.3
           Summary: Axima meta-package: all 47 Python modules in one install
           Author: Alan Chan
           License: MIT
@@ -48,23 +48,23 @@ jobs:
           """
           wheel = "Wheel-Version: 1.0\nGenerator: axima-meta-build\nRoot-Is-Purelib: true\nTag: py3-none-any\n"
           os.makedirs('dist', exist_ok=True)
-          out = 'dist/axima-0.1.2-py3-none-any.whl'
+          out = 'dist/axima-0.1.3-py3-none-any.whl'
           records = []
           with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
               for n, data in sorted(files.items()):
                   z.writestr(n, data)
                   h = base64.urlsafe_b64encode(hashlib.sha256(data).digest()).rstrip(b'=').decode()
                   records.append((n, f'sha256={h}', len(data)))
-              for n, data in [('axima-0.1.2.dist-info/METADATA', meta.encode()),
-                              ('axima-0.1.2.dist-info/WHEEL', wheel.encode())]:
+              for n, data in [('axima-0.1.3.dist-info/METADATA', meta.encode()),
+                              ('axima-0.1.3.dist-info/WHEEL', wheel.encode())]:
                   z.writestr(n, data)
                   h = base64.urlsafe_b64encode(hashlib.sha256(data).digest()).rstrip(b'=').decode()
                   records.append((n, f'sha256={h}', len(data)))
               rec = io.StringIO(); w = csv.writer(rec, lineterminator='\n')
               for r in records:
                   w.writerow(r)
-              w.writerow(('axima-0.1.2.dist-info/RECORD', '', ''))
-              z.writestr('axima-0.1.2.dist-info/RECORD', rec.getvalue())
+              w.writerow(('axima-0.1.3.dist-info/RECORD', '', ''))
+              z.writestr('axima-0.1.3.dist-info/RECORD', rec.getvalue())
           print(out, os.path.getsize(out))
           PY
       - name: Publish to PyPI
