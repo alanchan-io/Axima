@@ -1,10 +1,10 @@
 > 🧭 **三條獨立技術線**：可驗證壓縮核心 / Agent 生態(`axima-agent-*`) / PrismRT WebGPU 渲染(`axima-rt-*`，已歸檔)。三線共用品牌但互不依賴、可單獨使用；關係說明見 [Axima-DOCS/docs/relations.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩陣見 [compatibility.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 見 https://axima-io.github.io/Axima-RT/ 。
 > ▶️ **端到端可跑示範**：[E2E_REPORT.md](E2E_REPORT.md) — 真實 coding session → 壓縮 → 對照截斷/摘要 baseline，實測省 51.46% token、Flux 保真 0.6401 高於截斷 0.6293。
 
-> 📦 **pip 可裝 / Installable（namespace package）**：全部 56 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
+> 📦 **pip 可裝 / Installable（namespace package）**：全部 63 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
 > ✅ **CI**：全部 Python 模塊與 RT 模塊均帶 GitHub Actions CI，自動跑 `test_*.py`；統一生成器見 [scripts/packaging.py](scripts/packaging.py)。
 
-> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 41+8 模塊 / 67+16 測試文件 / 501+85 PASS（全量本地實測 89 文件 / 630 PASS；全系列 GitHub 共 84 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
+> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 全量本地實測 103 文件 / 695 PASS；全系列 GitHub 共 91 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
 
 # Axima
 
@@ -130,6 +130,13 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-CRDT** | 本地優先可驗證同步：GCounter/PNCounter/LWW/ORSet/RGA，收斂指紋 | [Axima-CRDT](https://github.com/axima-io/axima-crdt) |
 | **Axima-CRYPTO** | 系統密碼學原語：哈希承諾、Merkle 證明、Shamir 秘密共享、HMAC | [Axima-CRYPTO](https://github.com/axima-io/axima-crypto) |
 | **Axima-VIZ** | 確定性 2D SVG 可視化：柱狀/折線/餅/樹圖，字節級可復現 | [Axima-VIZ](https://github.com/axima-io/axima-viz) |
+| **Axima-CONC** | 確定性並發模型：協作式事件循環/Mutex/Semaphore/Actor，單線程可復現 | [Axima-CONC](https://github.com/axima-io/axima-conc) |
+| **Axima-GRAPH** | 圖算法：BFS/DFS/Dijkstra/Kruskal/拓撲排序/連通分量 | [Axima-GRAPH](https://github.com/axima-io/axima-graph) |
+| **Axima-ENCODE** | 底層編解碼：Varint/Base32/RLE/位打包，可逆 roundtrip | [Axima-ENCODE](https://github.com/axima-io/axima-encode) |
+| **Axima-PARSE** | 解析器組合子：literal/digits/seq/alt/many/between | [Axima-PARSE](https://github.com/axima-io/axima-parse) |
+| **Axima-STATS** | 統計與概率：均值/方差/分位數/正態密度/確定性洗牌/蒙特卡洛 | [Axima-STATS](https://github.com/axima-io/axima-stats) |
+| **Axima-IMAGE** | 純標準庫圖像處理：PPM 讀寫/灰度/反色/箱式模糊 | [Axima-IMAGE](https://github.com/axima-io/axima-image) |
+| **Axima-CONSENSUS** | 分布式共識模擬：Raft 風格選舉/多數派/複製日誌/提交 | [Axima-CONSENSUS](https://github.com/axima-io/axima-consensus) |
 
 ---
 

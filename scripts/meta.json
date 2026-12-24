@@ -364,6 +364,30 @@
     "installable": true
   },
   {
+    "name": "axima-conc",
+    "description": "确定性并发模型（协作式事件循环/Mutex/Semaphore/Actor）",
+    "py_modules": [
+      "conc"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_conc.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-consensus",
+    "description": "分布式共识模拟（Raft风格选举/多数派/复制日志）",
+    "py_modules": [
+      "consensus"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_consensus.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-corpus",
     "description": "Axima axima-corpus module",
     "py_modules": [
@@ -448,6 +472,18 @@
     "installable": true
   },
   {
+    "name": "axima-encode",
+    "description": "底层编解码（Varint/Base32/RLE/位打包）",
+    "py_modules": [
+      "encode"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_encode.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-fs",
     "description": "虚拟文件系统与可验证归档（内容寻址 inode/Merkle 根）",
     "py_modules": [
@@ -460,6 +496,18 @@
     "installable": true
   },
   {
+    "name": "axima-graph",
+    "description": "图算法（BFS/DFS/Dijkstra/Kruskal/拓扑排序/连通分量）",
+    "py_modules": [
+      "graph"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_graph.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-hierarchical",
     "description": "Axima axima-hierarchical module",
     "py_modules": [
@@ -468,6 +516,18 @@
     "test_files": [
       "test_hierarchical.py",
       "test_integration.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-image",
+    "description": "纯标准库图像处理（PPM读写/灰度/反色/箱式模糊）",
+    "py_modules": [
+      "image"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_image.py"
     ],
     "installable": true
   },
@@ -558,6 +618,18 @@
     "installable": true
   },
   {
+    "name": "axima-parse",
+    "description": "解析器组合子（literal/digits/seq/alt/many/between）",
+    "py_modules": [
+      "parse"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_parse.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-proof",
     "description": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
     "py_modules": [
@@ -613,6 +685,18 @@
     "test_files": [
       "test_integration.py",
       "test_standard.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-stats",
+    "description": "统计与概率基础（均值/方差/分位数/正态分布/蒙特卡洛）",
+    "py_modules": [
+      "stats"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_stats.py"
     ],
     "installable": true
   },
