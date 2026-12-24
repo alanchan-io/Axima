@@ -591,6 +591,66 @@
     "installable": true
   },
   {
+    "name": "axima-ops-config",
+    "description": "真实配置文件解析与合规检查（JSON/TOML/INI/env/YAML + 规则 + diff）",
+    "py_modules": [
+      "config"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_config.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-ops-prop",
+    "description": "属性测试/不变量引擎（确定性样本、可复现反例）",
+    "py_modules": [
+      "prop"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_prop.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-ops-retry",
+    "description": "重试退避与熔断（指数退避、抖动、三态熔断器）",
+    "py_modules": [
+      "retry"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_retry.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-ops-rotate",
+    "description": "真实日志轮转（按大小/行数切分、gzip 归档、保留策略）",
+    "py_modules": [
+      "rotate"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_rotate.py"
+    ],
+    "installable": true
+  },
+  {
+    "name": "axima-ops-sync",
+    "description": "真实目录增量同步（SHA-256 比对、计划、执行复核）",
+    "py_modules": [
+      "sync"
+    ],
+    "test_files": [
+      "test_integration.py",
+      "test_sync.py"
+    ],
+    "installable": true
+  },
+  {
     "name": "axima-opt",
     "description": "Axima axima-opt module",
     "py_modules": [

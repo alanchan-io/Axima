@@ -1,10 +1,10 @@
 > 🧭 **三條獨立技術線**：可驗證壓縮核心 / Agent 生態(`axima-agent-*`) / PrismRT WebGPU 渲染(`axima-rt-*`，已歸檔)。三線共用品牌但互不依賴、可單獨使用；關係說明見 [Axima-DOCS/docs/relations.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/relations.md)，RT 相容性矩陣見 [compatibility.md](https://github.com/axima-io/Axima-DOCS/blob/master/docs/compatibility.md)，RT live demo 見 https://axima-io.github.io/Axima-RT/ 。
 > ▶️ **端到端可跑示範**：[E2E_REPORT.md](E2E_REPORT.md) — 真實 coding session → 壓縮 → 對照截斷/摘要 baseline，實測省 51.46% token、Flux 保真 0.6401 高於截斷 0.6293。
 
-> 📦 **pip 可裝 / Installable（namespace package）**：全部 63 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
+> 📦 **pip 可裝 / Installable（namespace package）**：全部 68 個 Python 模塊用純標準庫 PEP517 backend 打包（零依賴，連 setuptools 都不需要）。`pip install git+https://github.com/axima-io/axima-compress.git` 後 `import axima.compress` 即可用。全部模塊共用 `axima` namespace，可同時安裝、不撞名、不覆蓋——頂層通用名（`mcp.py` / `compress.py` 等兼容 shim）絕不入 wheel，不會與 MCP SDK 或彼此衝突。本地 clone 仍可用頂層 `import compress`（兼容 shim）。
 > ✅ **CI**：全部 Python 模塊與 RT 模塊均帶 GitHub Actions CI，自動跑 `test_*.py`；統一生成器見 [scripts/packaging.py](scripts/packaging.py)。
 
-> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 全量本地實測 103 文件 / 695 PASS；全系列 GitHub 共 91 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
+> 📊 **全系列真實測試報告**：[TEST_REPORT.md](TEST_REPORT.md) — 全量本地實測 113 文件 / 745 PASS；全系列 GitHub 共 96 個 axima* 倉庫，清單見 [AXIMA_INVENTORY.md](https://github.com/axima-io/Axima)），每個模塊的執行結果、改變、優點、缺點 + 真實數字。
 
 # Axima
 
@@ -137,6 +137,18 @@ Axima 是一個開源技術系列，核心是「**可驗證的確定性上下文
 | **Axima-STATS** | 統計與概率：均值/方差/分位數/正態密度/確定性洗牌/蒙特卡洛 | [Axima-STATS](https://github.com/axima-io/axima-stats) |
 | **Axima-IMAGE** | 純標準庫圖像處理：PPM 讀寫/灰度/反色/箱式模糊 | [Axima-IMAGE](https://github.com/axima-io/axima-image) |
 | **Axima-CONSENSUS** | 分布式共識模擬：Raft 風格選舉/多數派/複製日誌/提交 | [Axima-CONSENSUS](https://github.com/axima-io/axima-consensus) |
+
+---
+
+## 運維與工程子系列 `axima-ops-*`（真實可用、可驗證）
+
+| 技術 | 簡介 | 倉庫 |
+|---|---|---|
+| **Axima-OPS-CONFIG** | 真實配置文件解析（JSON/TOML/INI/env/YAML）+ 合規規則 + diff | [axima-ops-config](https://github.com/axima-io/axima-ops-config) |
+| **Axima-OPS-ROTATE** | 真實日誌輪轉：按大小/行數切分、gzip 歸檔、保留策略 | [axima-ops-rotate](https://github.com/axima-io/axima-ops-rotate) |
+| **Axima-OPS-RETRY** | 重試退避與熔斷：指數退避、抖動、三態熔斷器 | [axima-ops-retry](https://github.com/axima-io/axima-ops-retry) |
+| **Axima-OPS-SYNC** | 真實目錄增量同步：SHA-256 比對、計劃、執行覆核 | [axima-ops-sync](https://github.com/axima-io/axima-ops-sync) |
+| **Axima-OPS-PROP** | 屬性測試 / 不變量引擎：確定性樣本、可復現反例 | [axima-ops-prop](https://github.com/axima-io/axima-ops-prop) |
 
 ---
 
